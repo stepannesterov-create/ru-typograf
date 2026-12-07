@@ -1,0 +1,19 @@
+{
+  "name": "ru-typograf",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Русская типографика для интерфейсов, скилл Codex и локальный форматер TypeScript",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test test/format.test.ts test/cli.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "6.0.3"
+  }
+}
